@@ -1,6 +1,6 @@
 import { useTrialLock } from '../store/trialLockStore';
 
-const API_URL = 'https://al-gazi-pos-backend.onrender.com';
+const API_URL = 'https://hotel-ghazi-pos-backend.onrender.com';
 
 // The server (free hosting) falls asleep when idle and takes up to a minute to wake. Calling this as soon as the
 // login screen opens wakes it while the user is still typing.
