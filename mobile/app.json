@@ -86,7 +86,11 @@
         "asyncRoutes": {
           "web": true
         }
+      },
+      "eas": {
+        "projectId": "e4682305-e31a-47e9-ae38-e7da0d81275b"
       }
-    }
+    },
+    "owner": "edenexpo1"
   }
 }
